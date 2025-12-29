@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"weather","l":"Base_UI"},{"p":"weather","l":"mainFrame"},{"p":"weather","l":"Weather"}];updateSearchResults();
